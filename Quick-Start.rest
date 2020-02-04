@@ -1,7 +1,7 @@
 Overall Test Structure
 ======================
 
-This is a basic detailed breakdown of [quickstart.py](https://github.com/DMTF/python-redfish-library/blob/master/examples/quickstart.py) examples. This will cover object creation and a simple call to the API.
+This is a basic detailed breakdown of `quickstart.py </DMTF/python-redfish-library/blob/master/examples/quickstart.py`_ examples. This will cover object creation and a simple call to the API.
 
 Make sure that redfish library is imported.
 
